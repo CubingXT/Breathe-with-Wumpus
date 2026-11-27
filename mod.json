@@ -1,0 +1,17 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "cubingxt.breathe-with-wumpus",
+	"name": "Breathe with Wumpus",
+	"version": "v0.0.0-alpha",
+	"developer": "CubingXT",
+	"description": "Breathe w/ Wumpus if you die after a percent.",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	}
+}
